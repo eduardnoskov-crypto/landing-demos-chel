@@ -1903,5 +1903,515 @@
       "width": 1080,
       "height": 1350
     }
+  ],
+  "kontora": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i5.photo.2gis.com/images/branch/0/30258560071277175_09db.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i3.photo.2gis.com/images/branch/0/30258560071277180_c8ae.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i0.photo.2gis.com/images/branch/0/30258560071277173_0231.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i6.photo.2gis.com/images/branch/0/30258560167719982_6bc8.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 853,
+      "height": 1280
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560071277182_b0e2.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p9.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560071277178_5c87.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p11.jpg",
+      "source": "https://i7.photo.2gis.com/images/branch/0/30258560071275623_8cdd.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    }
+  ],
+  "nikoborod": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i7.photo.2gis.com/photo-gallery/2ad3faa7-6738-4aec-b529-85c6544ca6fa.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/d8ee8774-af27-439d-8ff7-4b47b3bcaa41.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/cd6b59a6-2048-4c8c-b734-33774c5d5e4d.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1103,
+      "height": 1600
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/5124fc8b-6b7e-4660-abfd-80572adecf15.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i0.photo.2gis.com/photo-gallery/56fa1d98-e99c-47ac-a7a4-c5cfdff2cc2b.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1203,
+      "height": 1600
+    },
+    {
+      "file": "img/p11.jpg",
+      "source": "https://i7.photo.2gis.com/photo-gallery/ee1c54d9-1a8b-4d28-a100-c8d672624978.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/74cfe452-5243-47e8-89b8-d936c9bf67ee.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1299,
+      "height": 1600
+    }
+  ],
+  "epilqueen": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/fc4c3d72-3a6e-4732-8935-8c12d88de347.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/8885798f-c9c4-45fa-b705-2ff1dbc75cd5.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/83b7fe34-3a62-4efd-b576-034274fc0df4.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/623c4520-ef30-4c67-845f-85ebd081c79d.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p9.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/240f3106-98d5-4af8-bbb2-384c11d618f3.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p11.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/8b64da9f-4dcc-4bc2-95a1-c8c88cdc6f1f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p13.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/aee1c1b1-74ce-486a-85d5-5203927416fd.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    }
+  ],
+  "rukami": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/5232bf59-ab02-433f-830a-c33defab42a4.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/2350e68b-e1db-4a68-ad91-cce9859d458f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i4.photo.2gis.com/photo-gallery/5d015e7b-0b51-4b92-9628-d5a23e7dd2a4.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/c913be48-fe8b-4506-9141-19691fe9a3fc.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1268,
+      "height": 1600
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/8c9529b4-a1ed-48c2-b477-6e6d6a581c27.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p13.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/cd742ae2-0fcd-4670-9af7-82ed8923f947.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/61b88c6d-ec51-4663-9ef9-f53a666db785.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    }
+  ],
+  "kartel": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i7.photo.2gis.com/images/branch/0/30258560162946937_1068.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i1.photo.2gis.com/images/branch/0/30258560162946951_e9b7.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i4.photo.2gis.com/photo-gallery/84d38df1-ea71-4880-941a-9ae01da39429.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1206,
+      "height": 1572
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i2.photo.2gis.com/images/branch/0/30258560162946943_7a70.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 1440
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560162949053_9935.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1280,
+      "height": 1280
+    },
+    {
+      "file": "img/p12.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560162948441_260f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1131,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560094005211_b089.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "kosmo": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i6.photo.2gis.com/images/branch/0/30258560172809579_b8c6.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/deb071b0-81ac-4a09-a7ec-f20bf8f7bee3.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1207,
+      "height": 1600
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/6b8c56b0-79a4-45a1-b9a1-b670b098060f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1065,
+      "height": 1600
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i6.photo.2gis.com/images/branch/0/30258560172809579_b8c6.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1095,
+      "height": 1368
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/043e7b6b-657a-4a25-a255-46a2f7be08f0.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p12.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560172809803_94d6.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1280,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i1.photo.2gis.com/images/branch/0/30258560172809561_96f0.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    }
+  ],
+  "batbody": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/af08278a-4d04-4749-9f56-c96c3181a9b9.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i0.photo.2gis.com/photo-gallery/8fc9d34c-aa1c-42bb-98e9-79d8271da7a1.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1068,
+      "height": 1600
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i9.photo.2gis.com/photo-gallery/f3388e1f-c3fe-4c2d-8fbc-027ab12d3db1.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 961
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/f5c9bd77-0d85-44dc-bc5e-c49045ed6bbf.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 961
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/5e4f08c4-5211-4439-ba21-a472055095f0.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 961
+    },
+    {
+      "file": "img/p12.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/5ed0d6ca-0391-41b0-93a1-baa1bf0abab5.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1068,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i7.photo.2gis.com/images/branch/0/30258560175894715_02ef.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 961
+    }
+  ],
+  "podologia-parkovy": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/48ad2dcc-c5c3-4350-bb61-7290a6ffb1a1.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/83b5df7b-b8ff-4ba0-bdfc-7a68d92d22dc.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/bc674f8e-c043-478f-9e64-642d9ffe595a.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/b384e6ff-4820-4f42-8dd5-8fbbe62fa4a1.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/4bbb4a4b-e94d-4b02-b0b3-19065ae8a5e7.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 958
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i0.photo.2gis.com/photo-gallery/00527b58-124b-43c1-a11e-fd854447fb66.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/48ad2dcc-c5c3-4350-bb61-7290a6ffb1a1.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 960
+    }
+  ],
+  "ivleva": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/2da475cc-6efc-44ea-be89-05432bad0d34.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/bbc1ae6f-fa86-403e-a7e6-226fff42808e.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1199,
+      "height": 1600
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/68aeec42-7947-43bf-ac31-3d9ef85ab726.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/2da475cc-6efc-44ea-be89-05432bad0d34.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1280,
+      "height": 1600
+    },
+    {
+      "file": "img/p10.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/b1741173-e745-4809-89b7-ca17e880413c.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p12.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/8e155801-6a87-4068-af4e-72c2dafe9c4b.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/6c0055ae-aa65-4dbb-91ac-b8135b57aaaa.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1067,
+      "height": 1600
+    }
+  ],
+  "tyuning": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560078843308_9ca0.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i5.photo.2gis.com/images/branch/0/30258560078843244_4e5f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i3.photo.2gis.com/images/branch/0/30258560078843310_e61f.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "file": "img/p8.jpg",
+      "source": "https://i6.photo.2gis.com/images/branch/0/30258560078843306_caa9.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "file": "img/p11.jpg",
+      "source": "https://i3.photo.2gis.com/images/branch/0/30258560090744327_0c16.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1440,
+      "height": 1512
+    },
+    {
+      "file": "img/p13.jpg",
+      "source": "https://i3.photo.2gis.com/images/branch/0/30258560065338407_9401.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 1292,
+      "height": 1600
+    },
+    {
+      "file": "img/p14.jpg",
+      "source": "https://i1.photo.2gis.com/images/branch/15/2111062367004515_6abd.jpg",
+      "credit": "?????????? ?? ?????????",
+      "width": 848,
+      "height": 1131
+    }
   ]
 }

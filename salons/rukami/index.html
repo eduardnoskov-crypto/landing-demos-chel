@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Руками — студия массажа в Челябинске | демо по данным 2ГИС</title>
+<meta name="description" content="Демонстрационная страница студии массажа «Руками»: 5,0 ★, 388 отзывов, 53 фото. Массаж, SPA и тейпирование на Доватора, 42а.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/rukami/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20fill%3D%27%23ead9c8%27/%3E%3Ctext%20x%3D%2750%27%20y%3D%2767%27%20font-size%3D%2748%27%20font-family%3D%27Georgia%27%20text-anchor%3D%27middle%27%20fill%3D%27%23a94f2f%27%3E%D0%A0%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Руками — студия массажа в Челябинске | демо по данным 2ГИС">
+<meta property="og:description" content="Демонстрационная страница студии массажа «Руками»: 5,0 ★, 388 отзывов, 53 фото. Массаж, SPA и тейпирование на Доватора, 42а.">
+<meta property="og:url" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/rukami/">
+<meta property="og:image" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/rukami/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--accent:#c33;--bg:#f6f1e8;--ink:#17120f;--on-accent:#fff;--line:rgba(20,15,10,.18);--max:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;overflow-x:hidden}
+body.lb-open{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+p{margin:0 0 1em}
+h1,h2,h3,h4{margin:0;line-height:1.02;font-weight:700}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+.top{position:relative;z-index:30}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.brand .mark{display:inline-grid;place-items:center;width:34px;height:34px;border:1px solid currentColor;border-radius:50%;font-size:13px;line-height:1}
+.nav{display:flex;align-items:center;gap:22px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.nav a{opacity:.66;transition:opacity .2s}
+.nav a:hover{opacity:1}
+.top-phone{font-size:13px;font-weight:800;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid currentColor;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;transition:transform .2s,background .2s,color .2s}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-2px)}
+.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative}
+.hero h1{letter-spacing:-.045em}
+.lead{font-size:clamp(16px,1.55vw,21px);line-height:1.45;opacity:.82}
+.stats{display:flex;flex-wrap:wrap;gap:18px 38px}
+.stat b{display:block;font-size:clamp(26px,3.1vw,43px);line-height:1;letter-spacing:-.05em}
+.stat span{display:block;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.58}
+.gal{display:grid;gap:12px}
+.shot{position:relative;display:block;width:100%;overflow:hidden;background:rgba(0,0,0,.08);text-align:left}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
+.shot-n{position:absolute;left:8px;bottom:8px;z-index:2;font-size:9px;font-weight:800;letter-spacing:.1em;padding:3px 5px;background:rgba(0,0,0,.55);color:#fff}
+.price-empty{margin:0;opacity:.65;font-size:13px;max-width:32em}
+.price-rows{border-top:1px solid var(--line)}
+.price-row{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.price-row b{font-weight:800;white-space:nowrap}
+.price-src{margin:9px 0 0;font-size:10px;opacity:.5;letter-spacing:.03em}
+.foot{position:relative;z-index:2;padding:60px 0 90px;background:var(--foot-bg,#17120f);color:var(--foot-ink,#f7f1e7)}
+.foot-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.18)}
+.foot-brand{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.foot p{font-size:12px;line-height:1.65;opacity:.7;margin:0}
+.foot-links{display:flex;flex-direction:column;align-items:flex-start;gap:9px;font-size:13px;font-weight:700}
+.foot-links a{border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:2px}
+.disclaimer{margin:24px 0 0!important;font-size:10px!important;line-height:1.55!important;opacity:.5!important;max-width:62em}
+.call{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.lb{display:none;position:fixed;inset:0;z-index:100;background:rgba(8,8,8,.94);color:#fff;place-items:center}
+.lb.is-open{display:grid}
+.lb img{max-width:92vw;max-height:82vh;object-fit:contain;box-shadow:0 20px 80px rgba(0,0,0,.5)}
+.lb-x,.lb-prev,.lb-next{position:absolute;z-index:2;display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:24px;line-height:1;background:rgba(0,0,0,.25)}
+.lb-x{top:18px;right:18px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);max-width:80vw;font-size:10px;letter-spacing:.08em;text-align:center;opacity:.7}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:860px){.call{display:none}}
+@media(max-width:900px){.nav{display:none}.top-phone{display:none}}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 28px)}
+  .top-in{min-height:62px}
+  .foot{padding-bottom:92px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .lb-prev{left:8px}.lb-next{right:8px}.lb-x{top:8px;right:8px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+
+body.p-rukami{--line:rgba(44,33,28,.2);background:#ead9c8;color:#2c211c}
+.p-rukami .top{background:#ead9c8}
+.p-rukami .top-in{border-bottom:1px solid #2c211c}
+.p-rukami .brand .mark{border-radius:50% 50% 44% 56%;background:#a94f2f;color:#ead9c8;border-color:#a94f2f;transform:rotate(-8deg)}
+.p-rukami .hero{display:grid;grid-template-columns:.98fr 1.02fr;min-height:min(820px,92vh);border-bottom:1px solid #2c211c;position:relative;overflow:hidden}
+.p-rukami .hero:before{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(44,33,28,.14);border-radius:50%;left:-180px;top:-170px}
+.p-rukami .hero-copy{position:relative;padding:clamp(36px,5.2vw,80px) clamp(26px,4.4vw,60px) 40px;display:flex;flex-direction:column;justify-content:center;z-index:1}
+.p-rukami .hero-media{position:relative;border-left:1px solid #2c211c;overflow:hidden;min-height:440px}
+.p-rukami .hero-media img{width:100%;height:100%;object-fit:cover;filter:sepia(.12) saturate(.9)}
+.p-rukami .hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(44,33,28,.56))}
+.p-rukami .hero-word{position:absolute;left:14px;bottom:10px;z-index:2;font-family:Prata,Georgia,serif;font-size:clamp(62px,10vw,130px);line-height:.75;color:#ead9c8;letter-spacing:-.06em}
+.p-rukami .hero-word small{display:block;font-family:Manrope,sans-serif;font-size:8px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-left:6px}
+.p-rukami .kicker{margin-bottom:18px;color:#a94f2f}
+.p-rukami h1{font-family:Prata,Georgia,serif;font-size:clamp(46px,6.6vw,96px);line-height:.9;letter-spacing:-.045em;font-weight:400}
+.p-rukami h1 em{display:block;font-style:italic;color:#a94f2f}
+.p-rukami .standfirst{max-width:31em;margin:24px 0 0;font-size:15px;line-height:1.65}
+.p-rukami .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.p-rukami .btn{border-radius:999px}
+.p-rukami .btn.solid{background:#a94f2f;border-color:#a94f2f;color:#ead9c8}
+.p-rukami .hero-facts{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:34px;padding-top:16px;border-top:1px solid #2c211c}
+.p-rukami .hero-facts b{display:block;font-family:Prata,Georgia,serif;font-size:31px;line-height:1;font-weight:400}
+.p-rukami .hero-facts span{display:block;font-size:8px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.58;margin-top:5px}
+.p-rukami .note{border-bottom:1px solid #2c211c;padding:12px 0}
+.p-rukami .note .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 22px;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.p-rukami .section{padding:60px 0}
+.p-rukami .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;border-bottom:1px solid #2c211c;padding-bottom:12px;margin-bottom:22px}
+.p-rukami .head h2{font-family:Prata,Georgia,serif;font-size:clamp(34px,4.4vw,58px);line-height:1;letter-spacing:-.03em;font-weight:400}
+.p-rukami .head span{font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.p-rukami .intro{display:grid;grid-template-columns:1fr 1fr;gap:38px;padding:52px 0 56px;border-bottom:1px solid #2c211c}
+.p-rukami .intro .lead{font-family:Prata,Georgia,serif;font-size:clamp(26px,3.2vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0}
+.p-rukami .intro .lead em{color:#a94f2f;font-style:italic}
+.p-rukami .intro p{font-size:14px;line-height:1.75;margin:0;max-width:34em}
+.p-rukami .intro p+p{margin-top:12px}
+.p-rukami .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.p-rukami .service{border:1px solid #2c211c;border-radius:80px 80px 12px 12px;padding:28px 22px 30px;min-height:250px;display:flex;flex-direction:column;background:rgba(255,255,255,.16)}
+.p-rukami .service .icon{width:38px;height:38px;border:1px solid #2c211c;border-radius:50%;display:grid;place-items:center;font-family:Prata,serif;font-size:13px;margin-bottom:40px;color:#a94f2f}
+.p-rukami .service h3{font-family:Prata,Georgia,serif;font-size:clamp(24px,2.6vw,32px);line-height:1;font-weight:400;margin-bottom:11px}
+.p-rukami .service p{font-size:13px;line-height:1.65;margin:0;opacity:.82}
+.p-rukami .price-sec{display:grid;grid-template-columns:1fr 1fr;gap:0;border-bottom:1px solid #2c211c}
+.p-rukami .price-copy{padding:30px 30px 32px 0;border-right:1px solid #2c211c}
+.p-rukami .price-copy h2{font-family:Prata,Georgia,serif;font-size:clamp(34px,4.2vw,54px);line-height:.96;letter-spacing:-.03em;margin-bottom:12px;font-weight:400}
+.p-rukami .price-copy p{font-size:13px;line-height:1.65;margin:0;max-width:28em}
+.p-rukami .price-box{padding:30px 0 32px 30px}
+.p-rukami .price-row{border-bottom:1px solid #2c211c;padding:12px 0;font-size:14px}
+.p-rukami .price-empty{font-size:13px;line-height:1.7;opacity:.72}
+.p-rukami .gal{grid-template-columns:repeat(3,1fr);gap:12px}
+.p-rukami .gal .shot{aspect-ratio:4/5;border-radius:56px 56px 8px 8px;overflow:hidden}
+.p-rukami .gal .shot:nth-child(4),.p-rukami .gal .shot:nth-child(5),.p-rukami .gal .shot:nth-child(6){border-radius:8px 8px 56px 56px}
+.p-rukami .quote{padding:54px 0;border-top:1px solid #2c211c;border-bottom:1px solid #2c211c}
+.p-rukami .quote .wrap{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.p-rukami .quote blockquote{margin:0;font-family:Prata,Georgia,serif;font-size:clamp(32px,4.8vw,64px);line-height:.98;letter-spacing:-.04em;max-width:14em;font-weight:400}
+.p-rukami .quote cite{font-style:normal;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.55;max-width:14em}
+.p-rukami .faq{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.p-rukami .faq h2{font-family:Prata,Georgia,serif;font-size:clamp(34px,4.5vw,56px);line-height:.98;font-weight:400}
+.p-rukami .faq details{border-bottom:1px solid #2c211c;padding:13px 0}
+.p-rukami .faq summary{cursor:pointer;font-size:14px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:18px}
+.p-rukami .faq summary::-webkit-details-marker{display:none}
+.p-rukami .faq summary:after{content:"+";font-family:Prata,serif;font-size:22px;line-height:1;color:#a94f2f}
+.p-rukami .faq details[open] summary:after{content:"−"}
+.p-rukami .faq p{font-size:13px;line-height:1.65;margin:9px 0 0;max-width:40em;opacity:.8}
+.p-rukami .cta{padding:58px 0 78px}
+.p-rukami .cta-in{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:end;border-top:1px solid #2c211c;padding-top:22px}
+.p-rukami .cta h2{font-family:Prata,Georgia,serif;font-size:clamp(38px,5.4vw,72px);line-height:.92;letter-spacing:-.04em;font-weight:400}
+.p-rukami .cta p{font-size:13px;line-height:1.6;max-width:28em;margin:12px 0 0}
+.p-rukami .cta-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+@media(max-width:1024px){
+  .p-rukami .hero{grid-template-columns:1fr;min-height:0}
+  .p-rukami .hero-media{min-height:52vh;border-left:0;border-top:1px solid #2c211c}
+  .p-rukami .intro,.p-rukami .price-sec,.p-rukami .faq,.p-rukami .cta-in{grid-template-columns:1fr}
+  .p-rukami .price-copy{border-right:0;border-bottom:1px solid #2c211c;padding-right:0}
+  .p-rukami .price-box{padding-left:0}
+  .p-rukami .services{grid-template-columns:1fr}
+  .p-rukami .service{min-height:0;border-radius:60px 60px 10px 10px}
+  .p-rukami .cta-actions{justify-content:flex-start}
+}
+@media(max-width:640px){
+  .p-rukami .gal{grid-template-columns:1fr 1fr}
+}
+
+</style>
+</head>
+<body id="top" class="p-rukami" style="--accent:#a94f2f;--bg:#ead9c8;--ink:#2c211c;--on-accent:#ead9c8;--foot-bg:#2c211c;--foot-ink:#ead9c8">
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Руками — на главную">
+      <span class="mark">Р</span><span>Руками</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Фото</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-phone" href="tel:+73517000507">+7 (351) 700-05-07</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">Студия массажа · Доватора, 42а</div>
+      <h1>Массаж, после которого <em>выдыхают</em></h1>
+      <p class="standfirst">«Руками» — студия массажа в Челябинске. 5,0 ★, 388 отзывов и 53 фото в 2ГИС. Массаж, SPA и тейпирование, ежедневно с 09:00 до 21:30.</p>
+      <div class="hero-actions">
+        <a class="btn solid" href="tel:+73517000507">Записаться</a>
+        <a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001060806640" target="_blank" rel="noopener">Смотреть 2ГИС</a>
+      </div>
+      <div class="hero-facts">
+        <div><b>5</b><span>рейтинг</span></div>
+        <div><b>388</b><span>отзывов</span></div>
+        <div><b>53</b><span>фото</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="hero-img" src="img/hero.jpg" width="1400" height="1000" alt="Руками — массаж, фото из 2ГИС" fetchpriority="high" decoding="async">
+      <div class="hero-word">РУКАМИ<small>massage studio · Chelyabinsk</small></div>
+    </div>
+  </section>
+
+  <div class="note"><div class="wrap"><span>Массаж</span><span>SPA-процедуры</span><span>Тейпирование</span><span>388 отзывов</span><span>09:00–21:30</span></div></div>
+
+  <section class="wrap intro">
+    <p class="lead">Не «spa-ритуал на два часа», а работа <em>руками</em> — по запросу и по телу.</p>
+    <div>
+      <p>В карточке студии указаны массаж, SPA-процедуры и услуги тейпирования. 388 отзывов и рейтинг 5,0 — достаточная причина, чтобы не выдумывать «авторскую методику».</p>
+      <p>Цены в 2ГИС не опубликованы. Поэтому на этой странице нет прайса: стоимость и программу подтверждает студия по телефону.</p>
+    </div>
+  </section>
+
+  <section id="services" class="wrap section">
+    <div class="head"><h2>Что делают</h2><span>по открытой карточке</span></div>
+    <div class="services">
+      <article class="service"><div class="icon">01</div><h3>Массаж</h3><p>Основное направление студии. Вид массажа, длительность и стоимость уточняйте у администратора.</p></article>
+      <article class="service"><div class="icon">02</div><h3>SPA</h3><p>SPA-процедуры в карточке 2ГИС. Не обещаем конкретный результат — только место, где можно выдохнуть.</p></article>
+      <article class="service"><div class="icon">03</div><h3>Тейпирование</h3><p>Услуга указана в 2ГИС. Показания и схему подтверждает специалист на консультации.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="price-sec">
+      <div class="price-copy"><div class="kicker">Прайс</div><h2>Цены —<br>по телефону</h2><p>В открытой карточке 2ГИС цены не опубликованы. Не подставляем «средние» цифры: это было бы вымыслом.</p></div>
+      <div class="price-box"><p class="price-empty">В 2ГИС цены не опубликованы — уточняйте по телефону.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="wrap section">
+    <div class="head"><h2>Атмосфера</h2><span>фото из 2ГИС</span></div>
+    <div class="gal gal"><button class="shot" type="button" data-full="img/p2.jpg" data-cap="Руками · фото 1 из 2ГИС" aria-label="Открыть фото 1"><img class="" src="img/p2.jpg" width="1067" height="1600" alt="Руками — фото 1 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">01</span></button><button class="shot" type="button" data-full="img/p7.jpg" data-cap="Руками · фото 2 из 2ГИС" aria-label="Открыть фото 2"><img class="" src="img/p7.jpg" width="1268" height="1600" alt="Руками — фото 2 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">02</span></button><button class="shot" type="button" data-full="img/p5.jpg" data-cap="Руками · фото 3 из 2ГИС" aria-label="Открыть фото 3"><img class="" src="img/p5.jpg" width="1067" height="1600" alt="Руками — фото 3 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">03</span></button><button class="shot" type="button" data-full="img/p10.jpg" data-cap="Руками · фото 4 из 2ГИС" aria-label="Открыть фото 4"><img class="" src="img/p10.jpg" width="1067" height="1600" alt="Руками — фото 4 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">04</span></button><button class="shot" type="button" data-full="img/p13.jpg" data-cap="Руками · фото 5 из 2ГИС" aria-label="Открыть фото 5"><img class="" src="img/p13.jpg" width="1067" height="1600" alt="Руками — фото 5 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">05</span></button><button class="shot" type="button" data-full="img/p14.jpg" data-cap="Руками · фото 6 из 2ГИС" aria-label="Открыть фото 6"><img class="" src="img/p14.jpg" width="1067" height="1600" alt="Руками — фото 6 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">06</span></button></div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap"><blockquote>«388 отзывов — это 388 раз, когда человеку было не всё равно, куда идти».</blockquote><cite>Количество отзывов и рейтинг — из карточки 2ГИС на 30.11.2026. Не цитата клиента.</cite></div>
+  </section>
+
+  <section class="wrap section">
+    <div class="faq">
+      <div><div class="kicker">Перед визитом</div><h2>Вопросы<br>и ответы</h2></div>
+      <div>
+        <details><summary>Сколько стоит массаж?</summary><p>В 2ГИС цены не опубликованы. Позвоните по номеру +7 (351) 700-05-07 — вам назовут стоимость и свободное время.</p></details>
+        <details><summary>Какие услуги есть?</summary><p>В карточке указаны массаж, SPA-процедуры и тейпирование. Конкретные программы уточняйте у студии.</p></details>
+        <details><summary>Где находится студия?</summary><p>Челябинск, улица Доватора, 42а. Карточка с картой — в 2ГИС.</p></details>
+        <details><summary>Можно ли записаться онлайн?</summary><p>В карточке указан только VK. Надёжнее позвонить по телефону.</p></details>
+        <details><summary>Когда работаете?</summary><p>По данным 2ГИС — ежедневно с 09:00 до 21:30. Перед визитом лучше позвонить.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <div class="cta-in">
+      <div><h2>Телу не нужен<br>красивый слоган.</h2><p>Ему нужен хороший мастер и час без спешки. Позвоните — вам подберут время.</p></div>
+      <div class="cta-actions"><a class="btn solid" href="tel:+73517000507">+7 (351) 700-05-07</a><a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001060806640" target="_blank" rel="noopener">2ГИС</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contacts">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Руками</div>
+        <p>Челябинск, улица Доватора, 42а<br>пн–вс 09:00–21:30<br>Рейтинг 2ГИС: 5 ★ · 388 отзывов</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+73517000507">+7 (351) 700-05-07</a>
+        <a href="https://2gis.ru/chelyabinsk/firm/70000001060806640" target="_blank" rel="noopener">Карточка 2ГИС ↗</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <p class="disclaimer">Демонстрационная страница подготовлена по открытым данным 2ГИС. Не является официальным сайтом организации. Фотографии принадлежат авторам карточки.</p>
+  </div>
+</footer>
+<a class="call" href="tel:+73517000507">Позвонить · +7 (351) 700-05-07</a>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+  <button class="lb-x" type="button" aria-label="Закрыть">×</button>
+  <button class="lb-prev" type="button" aria-label="Предыдущее фото">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" type="button" aria-label="Следующее фото">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+
+(() => {
+  const lb = document.getElementById('lb');
+  if (!lb) return;
+  const image = document.getElementById('lb-img');
+  const cap = document.getElementById('lb-cap');
+  const items = [...document.querySelectorAll('.shot[data-full]')];
+  let index = 0;
+  const show = (n) => {
+    if (!items.length) return;
+    index = (n + items.length) % items.length;
+    const el = items[index];
+    image.src = el.dataset.full;
+    image.alt = el.querySelector('img')?.alt || '';
+    cap.textContent = el.dataset.cap || '';
+  };
+  const open = (n) => {
+    show(n);
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+    lb.querySelector('.lb-x').focus();
+  };
+  const close = () => {
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+    image.src = '';
+  };
+  items.forEach((el, i) => el.addEventListener('click', () => open(i)));
+  lb.querySelector('.lb-x').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(index - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(index + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+})();
+
+</script>
+</body>
+</html>

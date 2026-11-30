@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>НикоБород — барбершоп в Челябинске | демо по данным 2ГИС</title>
+<meta name="description" content="Демонстрационная страница барбершопа «НикоБород»: 5,0 ★, 673 отзыва, 53 фото, мужская стрижка от 600 ₽. Данные и фото из 2ГИС.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/nikoborod/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20fill%3D%27%23efe3cf%27/%3E%3Ctext%20x%3D%2750%27%20y%3D%2767%27%20font-size%3D%2748%27%20font-family%3D%27Georgia%27%20text-anchor%3D%27middle%27%20fill%3D%27%238b2f22%27%3E%D0%9D%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="НикоБород — барбершоп в Челябинске | демо по данным 2ГИС">
+<meta property="og:description" content="Демонстрационная страница барбершопа «НикоБород»: 5,0 ★, 673 отзыва, 53 фото, мужская стрижка от 600 ₽. Данные и фото из 2ГИС.">
+<meta property="og:url" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/nikoborod/">
+<meta property="og:image" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/nikoborod/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--accent:#c33;--bg:#f6f1e8;--ink:#17120f;--on-accent:#fff;--line:rgba(20,15,10,.18);--max:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;overflow-x:hidden}
+body.lb-open{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+p{margin:0 0 1em}
+h1,h2,h3,h4{margin:0;line-height:1.02;font-weight:700}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+.top{position:relative;z-index:30}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.brand .mark{display:inline-grid;place-items:center;width:34px;height:34px;border:1px solid currentColor;border-radius:50%;font-size:13px;line-height:1}
+.nav{display:flex;align-items:center;gap:22px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.nav a{opacity:.66;transition:opacity .2s}
+.nav a:hover{opacity:1}
+.top-phone{font-size:13px;font-weight:800;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid currentColor;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;transition:transform .2s,background .2s,color .2s}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-2px)}
+.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative}
+.hero h1{letter-spacing:-.045em}
+.lead{font-size:clamp(16px,1.55vw,21px);line-height:1.45;opacity:.82}
+.stats{display:flex;flex-wrap:wrap;gap:18px 38px}
+.stat b{display:block;font-size:clamp(26px,3.1vw,43px);line-height:1;letter-spacing:-.05em}
+.stat span{display:block;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.58}
+.gal{display:grid;gap:12px}
+.shot{position:relative;display:block;width:100%;overflow:hidden;background:rgba(0,0,0,.08);text-align:left}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
+.shot-n{position:absolute;left:8px;bottom:8px;z-index:2;font-size:9px;font-weight:800;letter-spacing:.1em;padding:3px 5px;background:rgba(0,0,0,.55);color:#fff}
+.price-empty{margin:0;opacity:.65;font-size:13px;max-width:32em}
+.price-rows{border-top:1px solid var(--line)}
+.price-row{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.price-row b{font-weight:800;white-space:nowrap}
+.price-src{margin:9px 0 0;font-size:10px;opacity:.5;letter-spacing:.03em}
+.foot{position:relative;z-index:2;padding:60px 0 90px;background:var(--foot-bg,#17120f);color:var(--foot-ink,#f7f1e7)}
+.foot-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.18)}
+.foot-brand{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.foot p{font-size:12px;line-height:1.65;opacity:.7;margin:0}
+.foot-links{display:flex;flex-direction:column;align-items:flex-start;gap:9px;font-size:13px;font-weight:700}
+.foot-links a{border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:2px}
+.disclaimer{margin:24px 0 0!important;font-size:10px!important;line-height:1.55!important;opacity:.5!important;max-width:62em}
+.call{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.lb{display:none;position:fixed;inset:0;z-index:100;background:rgba(8,8,8,.94);color:#fff;place-items:center}
+.lb.is-open{display:grid}
+.lb img{max-width:92vw;max-height:82vh;object-fit:contain;box-shadow:0 20px 80px rgba(0,0,0,.5)}
+.lb-x,.lb-prev,.lb-next{position:absolute;z-index:2;display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:24px;line-height:1;background:rgba(0,0,0,.25)}
+.lb-x{top:18px;right:18px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);max-width:80vw;font-size:10px;letter-spacing:.08em;text-align:center;opacity:.7}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:860px){.call{display:none}}
+@media(max-width:900px){.nav{display:none}.top-phone{display:none}}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 28px)}
+  .top-in{min-height:62px}
+  .foot{padding-bottom:92px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .lb-prev{left:8px}.lb-next{right:8px}.lb-x{top:8px;right:8px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+
+body.p-nikoborod{--line:rgba(37,30,24,.22);background:#efe3cf;color:#241d18}
+.p-nikoborod .top{background:#efe3cf}
+.p-nikoborod .top-in{border-bottom:1px solid #241d18}
+.p-nikoborod .brand .mark{border-radius:50%;background:#8b2f22;color:#efe3cf;border-color:#8b2f22}
+.p-nikoborod .hero{display:grid;grid-template-columns:.92fr 1.08fr;min-height:min(820px,92vh);border-bottom:1px solid #241d18}
+.p-nikoborod .hero-copy{position:relative;padding:clamp(34px,5vw,76px) clamp(26px,4.2vw,58px) 40px;display:flex;flex-direction:column;justify-content:center}
+.p-nikoborod .hero-copy:before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:#8b2f22}
+.p-nikoborod .hero-media{position:relative;border-left:1px solid #241d18;overflow:hidden;min-height:420px}
+.p-nikoborod .hero-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.p-nikoborod .hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(239,227,207,.25),transparent 45%,rgba(36,29,24,.62))}
+.p-nikoborod .hero-note{position:absolute;left:18px;bottom:18px;z-index:2;color:#efe3cf;font-size:9px;line-height:1.5;font-weight:800;letter-spacing:.14em;text-transform:uppercase;max-width:18em}
+.p-nikoborod .hero-stamp{position:absolute;right:18px;top:18px;z-index:2;width:96px;height:96px;border:1px solid #efe3cf;border-radius:50%;display:grid;place-content:center;text-align:center;color:#efe3cf;font-size:8px;line-height:1.35;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transform:rotate(9deg)}
+.p-nikoborod .kicker{margin-bottom:18px;color:#8b2f22}
+.p-nikoborod h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(54px,8.1vw,118px);line-height:.8;letter-spacing:-.055em;font-weight:600}
+.p-nikoborod h1 span{display:block;color:#8b2f22;font-style:italic;font-weight:400}
+.p-nikoborod .standfirst{max-width:30em;margin:26px 0 0;font-size:15px;line-height:1.62}
+.p-nikoborod .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.p-nikoborod .btn.solid{background:#8b2f22;border-color:#8b2f22;color:#efe3cf}
+.p-nikoborod .hero-facts{display:flex;flex-wrap:wrap;gap:17px 26px;margin-top:34px;padding-top:15px;border-top:1px solid #241d18}
+.p-nikoborod .hero-facts b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:31px;line-height:1;font-weight:700}
+.p-nikoborod .hero-facts span{display:block;font-size:8px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.58;margin-top:5px}
+.p-nikoborod .band{background:#241d18;color:#efe3cf;padding:13px 0;border-bottom:1px solid #241d18}
+.p-nikoborod .band .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.p-nikoborod .band b{color:#d8a08a;font-weight:800}
+.p-nikoborod .section{padding:60px 0}
+.p-nikoborod .intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:54px 0 58px;border-bottom:1px solid #241d18}
+.p-nikoborod .intro h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(36px,4.4vw,62px);line-height:.94;letter-spacing:-.035em;font-weight:600}
+.p-nikoborod .intro h2 em{color:#8b2f22;font-weight:400}
+.p-nikoborod .intro p{font-size:15px;line-height:1.72;max-width:38em;margin:0}
+.p-nikoborod .intro p+p{margin-top:12px}
+.p-nikoborod .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;border-bottom:1px solid #241d18;padding-bottom:12px;margin-bottom:20px}
+.p-nikoborod .head h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,4.4vw,58px);line-height:1;letter-spacing:-.03em;font-weight:600}
+.p-nikoborod .head span{font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;opacity:.55}
+.p-nikoborod .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #241d18;border-bottom:1px solid #241d18}
+.p-nikoborod .card{padding:24px 24px 30px 0}
+.p-nikoborod .card+.card{border-left:1px solid #241d18;padding-left:24px}
+.p-nikoborod .card .num{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;color:#8b2f22;margin-bottom:30px}
+.p-nikoborod .card h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(26px,2.7vw,36px);line-height:1;font-weight:600;margin-bottom:10px}
+.p-nikoborod .card p{font-size:13px;line-height:1.6;margin:0;opacity:.82}
+.p-nikoborod .price-sec{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border-bottom:1px solid #241d18}
+.p-nikoborod .price-copy{padding:32px 30px 34px 0;border-right:1px solid #241d18}
+.p-nikoborod .price-copy h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(35px,4.2vw,56px);line-height:.94;letter-spacing:-.03em;margin-bottom:12px}
+.p-nikoborod .price-copy p{font-size:13px;line-height:1.65;margin:0;max-width:28em}
+.p-nikoborod .price-box{padding:32px 0 34px 30px}
+.p-nikoborod .price-row{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #241d18;font-size:14px}
+.p-nikoborod .price-row b{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:700}
+.p-nikoborod .price-src{font-size:9px;letter-spacing:.08em;opacity:.55}
+.p-nikoborod .gal{grid-template-columns:repeat(3,1fr);gap:10px}
+.p-nikoborod .gal .shot{aspect-ratio:4/5}
+.p-nikoborod .quote{padding:56px 0;border-top:1px solid #241d18;border-bottom:1px solid #241d18}
+.p-nikoborod .quote .wrap{display:grid;grid-template-columns:1fr auto;gap:26px;align-items:end}
+.p-nikoborod .quote blockquote{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,5.2vw,70px);line-height:.95;letter-spacing:-.04em;max-width:12em}
+.p-nikoborod .quote cite{font-style:normal;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.6;max-width:15em}
+.p-nikoborod .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
+.p-nikoborod .faq h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(36px,4.5vw,58px);line-height:.95;font-weight:600}
+.p-nikoborod .faq details{border-bottom:1px solid #241d18;padding:13px 0}
+.p-nikoborod .faq summary{cursor:pointer;font-size:14px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:18px}
+.p-nikoborod .faq summary::-webkit-details-marker{display:none}
+.p-nikoborod .faq summary:after{content:"+";font-family:"Cormorant Garamond",serif;font-size:23px;line-height:1}
+.p-nikoborod .faq details[open] summary:after{content:"−"}
+.p-nikoborod .faq p{font-size:13px;line-height:1.62;margin:9px 0 0;max-width:40em}
+.p-nikoborod .cta{padding:58px 0 78px}
+.p-nikoborod .cta-in{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:end;border-top:1px solid #241d18;padding-top:22px}
+.p-nikoborod .cta h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,5.4vw,72px);line-height:.9;letter-spacing:-.04em}
+.p-nikoborod .cta p{font-size:13px;line-height:1.6;max-width:28em;margin:12px 0 0}
+.p-nikoborod .cta-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+@media(max-width:1024px){
+  .p-nikoborod .hero{grid-template-columns:1fr;min-height:0}
+  .p-nikoborod .hero-media{min-height:52vh;border-left:0;border-top:1px solid #241d18}
+  .p-nikoborod .intro{grid-template-columns:1fr;gap:18px}
+  .p-nikoborod .cards{grid-template-columns:1fr}
+  .p-nikoborod .card{padding:22px 0}
+  .p-nikoborod .card+.card{border-left:0;border-top:1px solid #241d18;padding-left:0}
+  .p-nikoborod .price-sec,.p-nikoborod .faq,.p-nikoborod .cta-in{grid-template-columns:1fr}
+  .p-nikoborod .price-copy{border-right:0;border-bottom:1px solid #241d18;padding-right:0}
+  .p-nikoborod .price-box{padding-left:0}
+  .p-nikoborod .cta-actions{justify-content:flex-start}
+}
+@media(max-width:640px){
+  .p-nikoborod .gal{grid-template-columns:1fr 1fr}
+  .p-nikoborod .gal .shot:nth-child(1){grid-row:auto;aspect-ratio:4/5}
+  .p-nikoborod .gal .shot:nth-child(4){grid-column:auto}
+  .p-nikoborod .hero-stamp{width:74px;height:74px;font-size:7px}
+}
+
+</style>
+</head>
+<body id="top" class="p-nikoborod" style="--accent:#8b2f22;--bg:#efe3cf;--ink:#241d18;--on-accent:#efe3cf;--foot-bg:#241d18;--foot-ink:#efe3cf">
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="НикоБород — на главную">
+      <span class="mark">Н</span><span>НикоБород</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Фото</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-phone" href="tel:+79193165275">+7 (919) 316-52-75</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">НикоБород · Чичерина, 42Б</div>
+      <h1>Стрижка, которую видно <span>в профиль</span></h1>
+      <p class="standfirst">Барбершоп «НикоБород»: 5,0 ★, 673 отзыва и 53 фото в 2ГИС. Мужская стрижка от 600 ₽, ежедневно с 10:00 до 21:00.</p>
+      <div class="hero-actions">
+        <a class="btn solid" href="tel:+79193165275">Записаться</a>
+        <a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001040052301" target="_blank" rel="noopener">Смотреть 2ГИС</a>
+      </div>
+      <div class="hero-facts">
+        <div><b>5</b><span>рейтинг</span></div>
+        <div><b>673</b><span>отзывов</span></div>
+        <div><b>600 ₽</b><span>стрижка от</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="hero-img" src="img/hero.jpg" width="1400" height="1000" alt="НикоБород — мужской портрет, фото из 2ГИС" fetchpriority="high" decoding="async">
+      <div class="hero-stamp">NikoBorod<br>Chelyabinsk<br>673 отзыва</div>
+      <div class="hero-note">Фотографии — из открытой карточки 2ГИС. Стрижки и работа с бородой.</div>
+    </div>
+  </section>
+
+  <div class="band"><div class="wrap"><span>Мужская стрижка <b>от 600 ₽</b></span><span>5,0 ★ · 673 отзыва</span><span>Чичерина, 42Б</span><span>10:00–21:00</span></div></div>
+
+  <section class="wrap intro">
+    <div><div class="kicker">Коротко о месте</div><h2>Не «образ»,<br>а <em>работа</em></h2></div>
+    <div>
+      <p>В карточке «НикоБорода» 673 отзыва и рейтинг 5,0. Это не сетевой салон с прайсом на десять страниц, а барбершоп с понятной специализацией: мужская стрижка и работа с бородой.</p>
+      <p>В 2ГИС указана цена мужской стрижки — от 600 ₽. Остальные услуги и свободное время лучше уточнить по телефону: страница не выдумывает то, чего нет в открытых данных.</p>
+    </div>
+  </section>
+
+  <section id="services" class="wrap section">
+    <div class="head"><h2>Что видно в карточке</h2><span>2ГИС · 30.11.2026</span></div>
+    <div class="cards">
+      <article class="card"><div class="num">01</div><h3>Мужская стрижка</h3><p>Цена в 2ГИС — от 600 ₽. Это точка входа, а не обещание, что любая стрижка столько и стоит.</p></article>
+      <article class="card"><div class="num">02</div><h3>Борода</h3><p>В фотографиях карточки — стрижки и работа с бородой. Конкретный набор услуг и цену подтверждает барбершоп.</p></article>
+      <article class="card"><div class="num">03</div><h3>Портрет</h3><p>53 фотографии — это не ретушь для соцсетей, а реальные работы и атмосфера места из открытого альбома 2ГИС.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="price-sec">
+      <div class="price-copy">
+        <div class="kicker">Одна честная цифра</div>
+        <h2>Мужская<br>стрижка от 600 ₽</h2>
+        <p>Это цена из карточки 2ГИС. Не добавляем «бороду за 400», «камуфляж за 300» и другие услуги, которых нет в опубликованных данных.</p>
+      </div>
+      <div class="price-box"><div class="price-rows"><div class="price-row"><span>Муж.стрижка</span><b>от 600 ₽</b></div></div><p class="price-src">Цены — из открытой карточки 2ГИС.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery" class="wrap section">
+    <div class="head"><h2>Работы</h2><span>фото из 2ГИС</span></div>
+    <div class="gal gal"><button class="shot" type="button" data-full="img/p8.jpg" data-cap="НикоБород · фото 1 из 2ГИС" aria-label="Открыть фото 1"><img class="" src="img/p8.jpg" width="1203" height="1600" alt="НикоБород — фото 1 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">01</span></button><button class="shot" type="button" data-full="img/p1.jpg" data-cap="НикоБород · фото 2 из 2ГИС" aria-label="Открыть фото 2"><img class="" src="img/p1.jpg" width="1200" height="1600" alt="НикоБород — фото 2 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">02</span></button><button class="shot" type="button" data-full="img/p5.jpg" data-cap="НикоБород · фото 3 из 2ГИС" aria-label="Открыть фото 3"><img class="" src="img/p5.jpg" width="1103" height="1600" alt="НикоБород — фото 3 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">03</span></button><button class="shot" type="button" data-full="img/p7.jpg" data-cap="НикоБород · фото 4 из 2ГИС" aria-label="Открыть фото 4"><img class="" src="img/p7.jpg" width="960" height="1280" alt="НикоБород — фото 4 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">04</span></button><button class="shot" type="button" data-full="img/p11.jpg" data-cap="НикоБород · фото 5 из 2ГИС" aria-label="Открыть фото 5"><img class="" src="img/p11.jpg" width="960" height="1280" alt="НикоБород — фото 5 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">05</span></button><button class="shot" type="button" data-full="img/p14.jpg" data-cap="НикоБород · фото 6 из 2ГИС" aria-label="Открыть фото 6"><img class="" src="img/p14.jpg" width="1299" height="1600" alt="НикоБород — фото 6 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">06</span></button></div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap">
+      <blockquote>«5,0 при 673 отзывах — это уже не случайность».</blockquote>
+      <cite>Рейтинг и количество отзывов — из открытой карточки 2ГИС на 30.11.2026. Это не цитата клиента.</cite>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="faq">
+      <div><div class="kicker">Перед записью</div><h2>Вопросы<br>и ответы</h2></div>
+      <div>
+        <details><summary>Сколько стоит мужская стрижка?</summary><p>В 2ГИС указано «Муж.стрижка от 600 ₽». Это минимальная цена из карточки; итоговую стоимость уточняйте у барбершопа.</p></details>
+        <details><summary>Как записаться?</summary><p>Позвоните по номеру +7 (919) 316-52-75 или воспользуйтесь онлайн-записью, указанной в 2ГИС.</p></details>
+        <details><summary>Где находится барбершоп?</summary><p>Челябинск, улица Чичерина, 42Б. Карточка с картой — по кнопке «Смотреть 2ГИС».</p></details>
+        <details><summary>Когда работаете?</summary><p>По данным 2ГИС — ежедневно с 10:00 до 21:00. Перед визитом лучше позвонить и уточнить свободное время.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <div class="cta-in">
+      <div><h2>Хорошая стрижка<br>начинается с записи.</h2><p>Позвоните — вам подтвердят время, цену и мастера.</p></div>
+      <div class="cta-actions"><a class="btn solid" href="tel:+79193165275">+7 (919) 316-52-75</a><a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001040052301" target="_blank" rel="noopener">2ГИС</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contacts">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">НикоБород</div>
+        <p>Челябинск, улица Чичерина, 42Б<br>пн–вс 10:00–21:00<br>Рейтинг 2ГИС: 5 ★ · 673 отзыва</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+79193165275">+7 (919) 316-52-75</a>
+        <a href="https://2gis.ru/chelyabinsk/firm/70000001040052301" target="_blank" rel="noopener">Карточка 2ГИС ↗</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <p class="disclaimer">Демонстрационная страница подготовлена по открытым данным 2ГИС. Не является официальным сайтом организации. Фотографии принадлежат авторам карточки.</p>
+  </div>
+</footer>
+<a class="call" href="tel:+79193165275">Позвонить · +7 (919) 316-52-75</a>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+  <button class="lb-x" type="button" aria-label="Закрыть">×</button>
+  <button class="lb-prev" type="button" aria-label="Предыдущее фото">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-next" type="button" aria-label="Следующее фото">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+
+(() => {
+  const lb = document.getElementById('lb');
+  if (!lb) return;
+  const image = document.getElementById('lb-img');
+  const cap = document.getElementById('lb-cap');
+  const items = [...document.querySelectorAll('.shot[data-full]')];
+  let index = 0;
+  const show = (n) => {
+    if (!items.length) return;
+    index = (n + items.length) % items.length;
+    const el = items[index];
+    image.src = el.dataset.full;
+    image.alt = el.querySelector('img')?.alt || '';
+    cap.textContent = el.dataset.cap || '';
+  };
+  const open = (n) => {
+    show(n);
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+    lb.querySelector('.lb-x').focus();
+  };
+  const close = () => {
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+    image.src = '';
+  };
+  items.forEach((el, i) => el.addEventListener('click', () => open(i)));
+  lb.querySelector('.lb-x').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(index - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(index + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+})();
+
+</script>
+</body>
+</html>
