@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marmelad — студия экоманикюра в Челябинске | демо по данным 2ГИС</title>
+<meta name="description" content="Демонстрационная страница Marmelad: 4,8 ★, 426 отзывов, 252 фото. Аппаратный маникюр, педикюр, гель-лак и наращивание на Доватора, 18. Данные и фото из 2ГИС.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/marmelad/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20fill%3D%27%23f2eee4%27/%3E%3Ctext%20x%3D%2750%27%20y%3D%2767%27%20font-size%3D%2748%27%20font-family%3D%27Georgia%27%20text-anchor%3D%27middle%27%20fill%3D%27%232d4a39%27%3EM%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marmelad — студия экоманикюра в Челябинске | демо по данным 2ГИС">
+<meta property="og:description" content="Демонстрационная страница Marmelad: 4,8 ★, 426 отзывов, 252 фото. Аппаратный маникюр, педикюр, гель-лак и наращивание на Доватора, 18. Данные и фото из 2ГИС.">
+<meta property="og:url" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/marmelad/">
+<meta property="og:image" content="https://eduardnoskov-crypto.github.io/landing-demos-chel/salons/marmelad/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--accent:#c33;--bg:#f6f1e8;--ink:#17120f;--on-accent:#fff;--line:rgba(20,15,10,.18);--max:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;overflow-x:hidden}
+body.lb-open{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+p{margin:0 0 1em}
+h1,h2,h3,h4{margin:0;line-height:1.02;font-weight:700}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+.top{position:relative;z-index:30}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.brand .mark{display:inline-grid;place-items:center;width:34px;height:34px;border:1px solid currentColor;border-radius:50%;font-size:13px;line-height:1}
+.nav{display:flex;align-items:center;gap:22px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.nav a{opacity:.66;transition:opacity .2s}
+.nav a:hover{opacity:1}
+.top-phone{font-size:13px;font-weight:800;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid currentColor;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;transition:transform .2s,background .2s,color .2s}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn:hover{transform:translateY(-2px)}
+.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.hero{position:relative}
+.hero h1{letter-spacing:-.045em}
+.lead{font-size:clamp(16px,1.55vw,21px);line-height:1.45;opacity:.82}
+.stats{display:flex;flex-wrap:wrap;gap:18px 38px}
+.stat b{display:block;font-size:clamp(26px,3.1vw,43px);line-height:1;letter-spacing:-.05em}
+.stat span{display:block;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.58}
+.gal{display:grid;gap:12px}
+.shot{position:relative;display:block;width:100%;overflow:hidden;background:rgba(0,0,0,.08);text-align:left}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.035)}
+.shot-n{position:absolute;left:8px;bottom:8px;z-index:2;font-size:9px;font-weight:800;letter-spacing:.1em;padding:3px 5px;background:rgba(0,0,0,.55);color:#fff}
+.price-empty{margin:0;opacity:.65;font-size:13px;max-width:32em}
+.price-rows{border-top:1px solid var(--line)}
+.price-row{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.price-row b{font-weight:800;white-space:nowrap}
+.price-src{margin:9px 0 0;font-size:10px;opacity:.5;letter-spacing:.03em}
+.foot{position:relative;z-index:2;padding:60px 0 90px;background:var(--foot-bg,#17120f);color:var(--foot-ink,#f7f1e7)}
+.foot-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.18)}
+.foot-brand{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.foot p{font-size:12px;line-height:1.65;opacity:.7;margin:0}
+.foot-links{display:flex;flex-direction:column;align-items:flex-start;gap:9px;font-size:13px;font-weight:700}
+.foot-links a{border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:2px}
+.disclaimer{margin:24px 0 0!important;font-size:10px!important;line-height:1.55!important;opacity:.5!important;max-width:62em}
+.call{position:fixed;left:12px;right:12px;bottom:12px;z-index:80;display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.lb{display:none;position:fixed;inset:0;z-index:100;background:rgba(8,8,8,.94);color:#fff;place-items:center}
+.lb.is-open{display:grid}
+.lb img{max-width:92vw;max-height:82vh;object-fit:contain;box-shadow:0 20px 80px rgba(0,0,0,.5)}
+.lb-x,.lb-prev,.lb-next{position:absolute;z-index:2;display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:24px;line-height:1;background:rgba(0,0,0,.25)}
+.lb-x{top:18px;right:18px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);max-width:80vw;font-size:10px;letter-spacing:.08em;text-align:center;opacity:.7}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:860px){.call{display:none}}
+@media(max-width:900px){.nav{display:none}.top-phone{display:none}}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 28px)}
+  .top-in{min-height:62px}
+  .foot{padding-bottom:92px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .lb-prev{left:8px}.lb-next{right:8px}.lb-x{top:8px;right:8px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+
+body.p-marmelad{--line:rgba(30,42,34,.18);background:#f2eee4;color:#1e2a22}
+.p-marmelad .top{background:#f2eee4}
+.p-marmelad .top-in{border-bottom:1px solid #1e2a22}
+.p-marmelad .brand .mark{border-radius:50% 50% 0 0;background:#2d4a39;color:#f2eee4;border-color:#2d4a39}
+.p-marmelad .hero{position:relative;display:grid;grid-template-columns:1.04fr .96fr;min-height:min(840px,94vh);border-bottom:1px solid #1e2a22;overflow:hidden}
+.p-marmelad .hero:before{content:"";position:absolute;left:-170px;bottom:-260px;width:620px;height:620px;border:1px solid rgba(45,74,57,.2);border-radius:50%;pointer-events:none}
+.p-marmelad .hero:after{content:"";position:absolute;right:28%;top:-190px;width:360px;height:360px;border:1px solid rgba(138,90,59,.18);border-radius:50%;pointer-events:none}
+.p-marmelad .hero-copy{position:relative;z-index:1;padding:clamp(34px,5.2vw,78px) clamp(24px,4.3vw,58px) 38px;display:flex;flex-direction:column;justify-content:center}
+.p-marmelad .kicker{margin-bottom:17px;color:#8a5a3b}
+.p-marmelad h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(48px,6.8vw,100px);line-height:.84;letter-spacing:-.052em;font-weight:500}
+.p-marmelad h1 em{display:block;font-style:italic;color:#8a5a3b;font-weight:400}
+.p-marmelad .award{display:inline-flex;align-items:center;gap:10px;width:max-content;max-width:100%;margin:0 0 22px;padding:8px 12px 8px 8px;border:1px solid rgba(45,74,57,.4);background:rgba(255,255,255,.3);font-size:9px;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.p-marmelad .award b{display:inline-grid;place-items:center;min-width:38px;height:22px;padding:0 6px;background:#2d4a39;color:#f2eee4;font-size:8px;letter-spacing:.12em}
+.p-marmelad .standfirst{max-width:31em;margin:22px 0 0;font-size:15px;line-height:1.72;color:rgba(30,42,34,.78)}
+.p-marmelad .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.p-marmelad .btn{border-color:rgba(30,42,34,.45)}
+.p-marmelad .btn.solid{background:#2d4a39;border-color:#2d4a39;color:#f2eee4}
+.p-marmelad .hero-facts{display:flex;flex-wrap:wrap;gap:16px 30px;margin-top:34px;padding-top:15px;border-top:1px solid rgba(30,42,34,.25)}
+.p-marmelad .hero-facts b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;line-height:.9;font-weight:600}
+.p-marmelad .hero-facts span{display:block;margin-top:4px;font-size:8px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#8a5a3b}
+.p-marmelad .hero-media{position:relative;min-height:460px;padding:clamp(18px,3vw,42px);display:flex;align-items:center;justify-content:center;background:#dfe7d9}
+.p-marmelad .hero-media:before{content:"";position:absolute;inset:12% 9% 8%;border:1px solid rgba(45,74,57,.35);border-radius:250px 250px 22px 22px;pointer-events:none}
+.p-marmelad .hero-media img{position:relative;z-index:1;width:100%;height:min(680px,76vh);object-fit:cover;border-radius:250px 250px 18px 18px;filter:saturate(.88) contrast(1.03)}
+.p-marmelad .hero-stamp{position:absolute;left:clamp(18px,3vw,42px);bottom:clamp(18px,3vw,42px);z-index:2;display:grid;place-items:center;width:92px;height:92px;border:1px solid #2d4a39;border-radius:50%;background:rgba(242,238,228,.88);font-size:8px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-align:center;line-height:1.35;transform:rotate(-8deg)}
+.p-marmelad .hero-note{position:absolute;right:clamp(18px,3vw,42px);bottom:clamp(18px,3vw,42px);z-index:2;background:#2d4a39;color:#f2eee4;padding:9px 12px;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.p-marmelad .botanical{background:#2d4a39;color:#f2eee4;border-bottom:1px solid #1e2a22}
+.p-marmelad .botanical .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px 0;font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.p-marmelad .botanical b{color:#d4b08a;font-weight:800}
+.p-marmelad .sec{padding:64px 0}
+.p-marmelad .sec-head{display:grid;grid-template-columns:1fr auto;gap:10px 28px;align-items:end;border-bottom:1px solid #1e2a22;padding-bottom:14px;margin-bottom:26px}
+.p-marmelad .sec-head h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(36px,4.8vw,64px);line-height:.92;letter-spacing:-.035em;font-weight:500}
+.p-marmelad .sec-head p{max-width:23em;margin:0;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-align:right;color:#8a5a3b}
+.p-marmelad .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.p-marmelad .service-card{position:relative;min-height:300px;padding:24px 22px 26px;border:1px solid rgba(30,42,34,.3);background:rgba(255,255,255,.24);display:flex;flex-direction:column}
+.p-marmelad .service-card:nth-child(2){background:#2d4a39;color:#f2eee4;border-color:#2d4a39}
+.p-marmelad .service-card:nth-child(3){background:#e6d9c8;border-color:#c8b39a}
+.p-marmelad .service-card .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;color:#8a5a3b;margin-bottom:auto}
+.p-marmelad .service-card:nth-child(2) .n{color:#d4b08a}
+.p-marmelad .service-card h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,3vw,43px);line-height:.9;letter-spacing:-.03em;font-weight:500;margin-top:34px}
+.p-marmelad .service-card p{font-size:13px;line-height:1.68;margin:13px 0 0;opacity:.8}
+.p-marmelad .service-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.p-marmelad .service-list span{border:1px solid rgba(30,42,34,.3);padding:7px 10px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.p-marmelad .ritual{display:grid;grid-template-columns:.86fr 1.14fr;gap:0;border-top:1px solid #1e2a22;border-bottom:1px solid #1e2a22}
+.p-marmelad .ritual-media{position:relative;min-height:520px;overflow:hidden;background:#dfe7d9;border-right:1px solid #1e2a22}
+.p-marmelad .ritual-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.p-marmelad .ritual-media figcaption{position:absolute;left:16px;bottom:16px;background:#f2eee4;padding:7px 9px;font-size:8px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.p-marmelad .ritual-copy{padding:clamp(28px,4vw,58px);display:flex;flex-direction:column;justify-content:center}
+.p-marmelad .ritual-copy h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,5vw,70px);line-height:.9;letter-spacing:-.04em;font-weight:500}
+.p-marmelad .ritual-copy h2 em{color:#8a5a3b;font-style:italic}
+.p-marmelad .ritual-copy p{max-width:33em;margin:20px 0 0;font-size:14px;line-height:1.76;color:rgba(30,42,34,.78)}
+.p-marmelad .ritual-copy .quote{margin:26px 0 0;padding:16px 0 0;border-top:1px solid rgba(30,42,34,.25);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.25;font-style:italic;color:#8a5a3b}
+.p-marmelad .gal{grid-template-columns:1.15fr .85fr .85fr;grid-auto-rows:235px;gap:10px}
+.p-marmelad .gal .shot{height:100%;aspect-ratio:auto;border:1px solid rgba(30,42,34,.18)}
+.p-marmelad .gal .shot:nth-child(1){grid-row:span 2}
+.p-marmelad .gal .shot:nth-child(6){grid-column:1/-1}
+.p-marmelad .gal .shot img{height:100%;object-fit:cover}
+.p-marmelad .price-sec{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #1e2a22;border-bottom:1px solid #1e2a22;margin-top:64px}
+.p-marmelad .price-copy,.p-marmelad .price-box{padding:30px 28px}
+.p-marmelad .price-copy{border-right:1px solid #1e2a22;background:#e6d9c8}
+.p-marmelad .price-copy h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,4.2vw,56px);line-height:.93;letter-spacing:-.035em;font-weight:500;margin-bottom:12px}
+.p-marmelad .price-copy p{max-width:26em;margin:0;font-size:13px;line-height:1.7}
+.p-marmelad .price-box{display:flex;flex-direction:column;justify-content:center}
+.p-marmelad .price-empty{font-size:14px;line-height:1.7;max-width:27em}
+.p-marmelad .numbers{background:#2d4a39;color:#f2eee4;padding:42px 0;margin-top:64px}
+.p-marmelad .numbers .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.p-marmelad .num{padding:4px 22px;border-left:1px solid rgba(242,238,228,.3)}
+.p-marmelad .num:first-child{border-left:0;padding-left:0}
+.p-marmelad .num b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,5vw,66px);line-height:.85;font-weight:600}
+.p-marmelad .num span{display:block;margin-top:6px;font-size:8px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#d4b08a}
+.p-marmelad .faq{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;padding:64px 0}
+.p-marmelad .faq h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(38px,4.6vw,62px);line-height:.9;letter-spacing:-.035em;font-weight:500}
+.p-marmelad .faq details{border-bottom:1px solid rgba(30,42,34,.25);padding:13px 0}
+.p-marmelad .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;font-size:14px;font-weight:800}
+.p-marmelad .faq summary::-webkit-details-marker{display:none}
+.p-marmelad .faq summary:after{content:"+";font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1;color:#8a5a3b}
+.p-marmelad .faq details[open] summary:after{content:"−"}
+.p-marmelad .faq p{max-width:40em;margin:9px 0 0;font-size:13px;line-height:1.7;color:rgba(30,42,34,.75)}
+.p-marmelad .cta{padding:0 0 74px}
+.p-marmelad .cta-in{display:grid;grid-template-columns:1.18fr .82fr;gap:24px;align-items:end;border-top:1px solid #1e2a22;padding-top:23px}
+.p-marmelad .cta h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(42px,5.8vw,82px);line-height:.86;letter-spacing:-.045em;font-weight:500}
+.p-marmelad .cta h2 em{color:#8a5a3b;font-style:italic}
+.p-marmelad .cta p{max-width:29em;margin:12px 0 0;font-size:13px;line-height:1.7}
+.p-marmelad .cta-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.p-marmelad .social{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.p-marmelad .social a{border-bottom:1px solid rgba(30,42,34,.4);padding-bottom:2px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:1024px){
+  .p-marmelad .hero{grid-template-columns:1fr;min-height:0}
+  .p-marmelad .hero-media{min-height:54vh;border-top:1px solid #1e2a22}
+  .p-marmelad .hero-media img{height:52vh}
+  .p-marmelad .service-grid{grid-template-columns:1fr}
+  .p-marmelad .service-card{min-height:0}
+  .p-marmelad .ritual,.p-marmelad .price-sec,.p-marmelad .faq,.p-marmelad .cta-in{grid-template-columns:1fr}
+  .p-marmelad .ritual-media{border-right:0;border-bottom:1px solid #1e2a22;min-height:420px}
+  .p-marmelad .price-copy{border-right:0;border-bottom:1px solid #1e2a22}
+  .p-marmelad .numbers .wrap{grid-template-columns:1fr 1fr;row-gap:28px}
+  .p-marmelad .num:nth-child(3){border-left:0;padding-left:0}
+  .p-marmelad .cta-actions{justify-content:flex-start}
+}
+@media(max-width:700px){
+  .p-marmelad .sec-head{grid-template-columns:1fr}
+  .p-marmelad .sec-head p{text-align:left}
+  .p-marmelad .gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .p-marmelad .gal .shot:nth-child(1){grid-row:span 2}
+  .p-marmelad .hero-media img{height:54vh;border-radius:180px 180px 14px 14px}
+  .p-marmelad .hero-stamp{width:76px;height:76px;font-size:7px}
+  .p-marmelad .hero-note{font-size:8px}
+  .p-marmelad .numbers .wrap{grid-template-columns:1fr 1fr}
+}
+
+</style>
+</head>
+<body id="top" class="p-marmelad" style="--accent:#2d4a39;--bg:#f2eee4;--ink:#1e2a22;--on-accent:#f2eee4;--foot-bg:#1e2a22;--foot-ink:#f2eee4">
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Marmelad — на главную">
+      <span class="mark">M</span><span>Marmelad</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#services">Услуги</a>
+      <a href="#gallery">Фото</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-phone" href="tel:+79227000451">+7 (922) 700-04-51</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="award"><b>2ГИС</b>Лучшая ногтевая студия 2026</div>
+      <div class="kicker">Студия экоманикюра · Доватора, 18</div>
+      <h1>Маникюр<br><em>среди зелени</em></h1>
+      <p class="standfirst">Marmelad — студия экоманикюра в Челябинске. 4,8 ★, 426 отзывов и 252 фото в 2ГИС. Аппаратный маникюр, педикюр, гель-лак и наращивание — по предварительной записи.</p>
+      <div class="hero-actions">
+        <a class="btn solid" href="tel:+79227000451">Записаться</a>
+        <a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001037504389" target="_blank" rel="noopener">Смотреть в 2ГИС</a>
+      </div>
+      <div class="hero-facts">
+        <div><b>4,8</b><span>рейтинг 2ГИС</span></div>
+        <div><b>426</b><span>отзывов</span></div>
+        <div><b>252</b><span>фото</span></div>
+        <div><b>7</b><span>дней в неделю</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="hero-img" src="img/hero.jpg" width="1400" height="1000" alt="Marmelad — студия экоманикюра, интерьер с растениями, фото из 2ГИС" fetchpriority="high" decoding="async">
+      <div class="hero-stamp">eco<br>manicure<br>studio</div>
+      <div class="hero-note">Доватора, 18 · 09:00–21:00</div>
+    </div>
+  </section>
+
+  <div class="botanical"><div class="wrap"><span><b>Аппаратный маникюр</b></span><span><b>Педикюр</b></span><span><b>Гель-лак</b></span><span><b>Наращивание</b></span><span>по записи · 09:00–21:00</span></div></div>
+
+  <section id="services" class="wrap sec">
+    <div class="sec-head">
+      <div><div class="kicker">Направления</div><h2>Что делает Marmelad</h2></div>
+      <p>только услуги, указанные<br>в открытой карточке 2ГИС</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card">
+        <div class="n">01</div>
+        <h3>Аппаратный<br>маникюр</h3>
+        <p>Основная услуга студии. В карточке 2ГИС также указаны мужской и детский маникюр — уточняйте, что подойдёт именно вам.</p>
+      </article>
+      <article class="service-card">
+        <div class="n">02</div>
+        <h3>Педикюр<br>и уход</h3>
+        <p>Женский и мужской педикюр. В студии работают по записи, поэтому время и стоимость лучше подтвердить заранее.</p>
+      </article>
+      <article class="service-card">
+        <div class="n">03</div>
+        <h3>Гель-лак<br>и наращивание</h3>
+        <p>Покрытие гель-лаком, наращивание гелем и акрилом. Конкретный дизайн и цена — в студии: в 2ГИС прайс не опубликован.</p>
+      </article>
+    </div>
+    <div class="service-list">
+      <span>Женский педикюр</span><span>Мужской педикюр</span><span>Мужской маникюр</span><span>Детский маникюр</span><span>Наращивание гелем</span><span>Наращивание акрилом</span><span>Обучение мастеров</span>
+    </div>
+  </section>
+
+  <section class="ritual">
+    <figure class="ritual-media">
+      <img class="" src="img/p2.jpg" width="1000" height="1500" alt="Средства для ухода за ногтями в Marmelad, фото из 2ГИС" loading="lazy" decoding="async">
+      <figcaption>Фото из карточки 2ГИС</figcaption>
+    </figure>
+    <div class="ritual-copy">
+      <div class="kicker">Ритуал</div>
+      <h2>Не просто<br><em>«покрасить»</em></h2>
+      <p>Эко-маникюр — это про внимание к деталям: подготовка, аккуратная работа с кутикулой, покрытие и уход. В карточке Marmelad 252 фото — можно заранее рассмотреть и студию, и работы мастеров.</p>
+      <p>Мы не придумываем прайс и не обещаем «идеал». На странице — только открытые данные 2ГИС: услуги, рейтинг, адрес и фотографии.</p>
+      <div class="quote">«When life gives you lemons — make Marmelad»</div>
+    </div>
+  </section>
+
+  <section id="gallery" class="wrap sec">
+    <div class="sec-head">
+      <div><div class="kicker">Атмосфера</div><h2>Фото студии</h2></div>
+      <p>из открытого альбома<br>карточки 2ГИС</p>
+    </div>
+    <div class="gal gal"><button class="shot" type="button" data-full="img/p1.jpg" data-cap="Marmelad · фото 1 из 2ГИС" aria-label="Открыть фото 1"><img class="" src="img/p1.jpg" width="1125" height="1500" alt="Marmelad — фото 1 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">01</span></button><button class="shot" type="button" data-full="img/p2.jpg" data-cap="Marmelad · фото 2 из 2ГИС" aria-label="Открыть фото 2"><img class="" src="img/p2.jpg" width="1000" height="1500" alt="Marmelad — фото 2 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">02</span></button><button class="shot" type="button" data-full="img/p3.jpg" data-cap="Marmelad · фото 3 из 2ГИС" aria-label="Открыть фото 3"><img class="" src="img/p3.jpg" width="1125" height="1500" alt="Marmelad — фото 3 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">03</span></button><button class="shot" type="button" data-full="img/p4.jpg" data-cap="Marmelad · фото 4 из 2ГИС" aria-label="Открыть фото 4"><img class="" src="img/p4.jpg" width="1125" height="1500" alt="Marmelad — фото 4 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">04</span></button><button class="shot" type="button" data-full="img/p5.jpg" data-cap="Marmelad · фото 5 из 2ГИС" aria-label="Открыть фото 5"><img class="" src="img/p5.jpg" width="1125" height="1500" alt="Marmelad — фото 5 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">05</span></button><button class="shot" type="button" data-full="img/p6.jpg" data-cap="Marmelad · фото 6 из 2ГИС" aria-label="Открыть фото 6"><img class="" src="img/p6.jpg" width="1125" height="1500" alt="Marmelad — фото 6 из 2ГИС" loading="lazy" decoding="async"><span class="shot-n">06</span></button></div>
+  </section>
+
+  <section class="wrap">
+    <div class="price-sec">
+      <div class="price-copy">
+        <div class="kicker">Стоимость</div>
+        <h2>Цены —<br>в студии</h2>
+        <p>В открытой карточке 2ГИС цены не опубликованы. Мы не подставляем «средние по рынку»: актуальный прайс подтверждает студия.</p>
+      </div>
+      <div class="price-box">
+        <p class="price-empty">Позвоните или напишите в Telegram — там подтвердят стоимость и свободное время.</p>
+        <div class="social">
+          <a href="https://t.me/marmelad_studio74" target="_blank" rel="noopener">Telegram ↗</a>
+          <a href="https://vk.ru/marmeladnails" target="_blank" rel="noopener">VK ↗</a>
+          <a href="http://n815243.yclients.ru" target="_blank" rel="noopener">Онлайн-запись ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="numbers">
+    <div class="wrap">
+      <div class="num"><b>4,8</b><span>рейтинг 2ГИС</span></div>
+      <div class="num"><b>426</b><span>отзывов</span></div>
+      <div class="num"><b>252</b><span>фото</span></div>
+      <div class="num"><b>09–21</b><span>каждый день</span></div>
+    </div>
+  </section>
+
+  <section class="wrap faq">
+    <div><div class="kicker">До записи</div><h2>Частые<br>вопросы</h2></div>
+    <div>
+      <details><summary>Сколько стоит маникюр?</summary><p>В карточке 2ГИС цены не опубликованы. Позвоните по номеру +7 (922) 700-04-51 — там подтвердят стоимость и время.</p></details>
+      <details><summary>Какие услуги есть?</summary><p>В 2ГИС указаны аппаратный маникюр, гель-лак, наращивание гелем и акрилом, женский и мужской педикюр, мужской и детский маникюр. Также есть обучение мастеров.</p></details>
+      <details><summary>Где вы находитесь?</summary><p>Челябинск, улица Доватора, 18. Карточка с картой — в 2ГИС.</p></details>
+      <details><summary>Как записаться?</summary><p>Позвоните по телефону +7 (922) 700-04-51, напишите в Telegram или воспользуйтесь онлайн-записью. В карточке указано, что студия работает по предварительной записи.</p></details>
+      <details><summary>Работаете каждый день?</summary><p>По данным 2ГИС — ежедневно с 09:00 до 21:00. Перед визитом лучше позвонить.</p></details>
+    </div>
+  </section>
+
+  <section class="cta wrap">
+    <div class="cta-in">
+      <div>
+        <h2>Ваш маникюр<br><em>начинается с вопроса</em></h2>
+        <p>Позвоните — вам подтвердят время, услугу и стоимость. Или напишите в Telegram: так удобнее, если хочется сначала посмотреть работы.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn solid" href="tel:+79227000451">+7 (922) 700-04-51</a>
+        <a class="btn" href="https://2gis.ru/chelyabinsk/firm/70000001037504389" target="_blank" rel="noopener">Карточка 2ГИС</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contacts">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Marmelad</div>
+        <p>Челябинск, улица Доватора, 18<br>пн–вс 09:00–21:00<br>Рейтинг 2ГИС: 4,8 ★ · 426 отзывов</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+79227000451">+7 (922) 700-04-51</a>
+        <a href="https://2gis.ru/chelyabinsk/firm/70000001037504389" target="_blank" rel="noopener">Карточка 2ГИС ↗</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <p class="disclaimer">Демонстрационная страница подготовлена по открытым данным 2ГИС. Не является официальным сайтом организации. Фотографии принадлежат авторам карточки.</p>
+  </div>
+</footer>
+<a class="call" href="tel:+79227000451">Позвонить · +7 (922) 700-04-51</a>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+  <button class="lb-x" type="button" aria-label="Закрыть">×</button>
+  <button class="lb-prev" type="button" aria-label="Предыдущее фото">‹</button>
+  <img id="lb-img" src="" alt="Просмотр фотографии">
+  <button class="lb-next" type="button" aria-label="Следующее фото">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+<script>
+
+(() => {
+  const lb = document.getElementById('lb');
+  if (!lb) return;
+  const image = document.getElementById('lb-img');
+  const cap = document.getElementById('lb-cap');
+  const items = [...document.querySelectorAll('.shot[data-full]')];
+  let index = 0;
+  const show = (n) => {
+    if (!items.length) return;
+    index = (n + items.length) % items.length;
+    const el = items[index];
+    image.src = el.dataset.full;
+    image.alt = el.querySelector('img')?.alt || '';
+    cap.textContent = el.dataset.cap || '';
+  };
+  const open = (n) => {
+    show(n);
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+    lb.querySelector('.lb-x').focus();
+  };
+  const close = () => {
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+    image.src = '';
+  };
+  items.forEach((el, i) => el.addEventListener('click', () => open(i)));
+  lb.querySelector('.lb-x').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(index - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(index + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(index - 1);
+    if (e.key === 'ArrowRight') show(index + 1);
+  });
+})();
+
+</script>
+</body>
+</html>

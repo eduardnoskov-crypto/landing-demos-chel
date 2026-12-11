@@ -2413,5 +2413,246 @@
       "width": 848,
       "height": 1131
     }
+  ],
+  "marmelad": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/81e302b7-1cd9-4c09-821d-51a0b5dddb60.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/721e1a48-6ace-4185-9a2d-89baf8ec2754.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i4.photo.2gis.com/photo-gallery/f9ed7f83-4f33-4f46-b702-f6006888cd4c.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1000,
+      "height": 1500
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i8.photo.2gis.com/images/branch/0/30258560048049195_a9ba.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/3f0b58c3-6ed3-41b6-bc44-30f9dd885d84.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i2.photo.2gis.com/photo-gallery/85ed27b3-7a84-41de-9c17-44151e9a1b28.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p6.jpg",
+      "source": "https://i1.photo.2gis.com/photo-gallery/b4fa41fa-9800-42d7-9e8f-1facb78759c3.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    }
+  ],
+  "manikuroff": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/8564ee2b-5f12-4454-bdb5-f42841ec6b6a.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/478a24fa-9385-43f6-8a75-cfd89ae0f5b4.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i4.photo.2gis.com/photo-gallery/b7d276c9-ac52-46e8-b74e-c24935475034.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/cfd57ec2-497a-4c77-89af-72c2482eb897.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/7b4d5b73-2198-462e-8e60-4b41b1a78fce.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i0.photo.2gis.com/photo-gallery/12ace53d-dbfd-46f4-82f5-2d26311e1de4.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p6.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/87afc064-73d6-4862-8a10-dc14d456dec2.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p7.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/ded4357e-d1cf-4f8e-aff8-131d964f789e.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    }
+  ],
+  "royal-room": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560162466449_b626.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i7.photo.2gis.com/photo-gallery/2e50c904-bc23-44d8-81c7-22f43751bc8b.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1130,
+      "height": 1500
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/b7f735dd-a5e5-49cf-85bb-8d1f7c8305a5.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1127,
+      "height": 1500
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i4.photo.2gis.com/images/branch/15/2111062371443366_95e3.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/9b5a633f-d391-4e91-86d2-bba11d52fef8.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1127,
+      "height": 1500
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/87bf5532-0ae0-4f9c-8a5e-9895ee280288.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1130,
+      "height": 1500
+    },
+    {
+      "file": "img/p6.jpg",
+      "source": "https://i5.photo.2gis.com/photo-gallery/8a3ddae3-26e0-4a39-99ec-eb1e0cd6048e.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1130,
+      "height": 1500
+    }
+  ],
+  "connect": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i7.photo.2gis.com/images/branch/0/30258560102051256_bcc0.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560048343740_4489.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 998,
+      "height": 1500
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i0.photo.2gis.com/photo-gallery/ddaf2c79-a9c9-4ba6-8a2d-b41983cbebf6.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560089006011_c493.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1130,
+      "height": 1500
+    },
+    {
+      "file": "img/p4.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/4828f41d-88b7-4ef3-a7e4-2f63c2ab0dc4.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1200,
+      "height": 903
+    },
+    {
+      "file": "img/p5.jpg",
+      "source": "https://i2.photo.2gis.com/images/branch/0/30258560175411136_375c.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "img/p6.jpg",
+      "source": "https://i9.photo.2gis.com/images/branch/0/30258560082966067_00e1.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1200,
+      "height": 798
+    }
+  ],
+  "stopymed": [
+    {
+      "file": "img/hero.jpg",
+      "source": "https://i3.photo.2gis.com/photo-gallery/45a3e29f-47bc-48d9-b739-9b94c02aa0ce.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1400,
+      "height": 1000
+    },
+    {
+      "file": "img/p1.jpg",
+      "source": "https://i6.photo.2gis.com/photo-gallery/69dcc474-6afe-4c18-8760-8e0df7df1221.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1125,
+      "height": 1500
+    },
+    {
+      "file": "img/p2.jpg",
+      "source": "https://i8.photo.2gis.com/photo-gallery/265e3766-c901-4409-85bb-48ece5cf0aae.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "img/p3.jpg",
+      "source": "https://i1.photo.2gis.com/video-gallery/e4883a5f-8dea-400d-b589-81177aed9872.jpg",
+      "credit": "Фотография из 2ГИС",
+      "width": 844,
+      "height": 1500
+    }
   ]
 }
